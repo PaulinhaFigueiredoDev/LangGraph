@@ -40,5 +40,5 @@ export_graph = graph.compile()
 png_bytes = export_graph.get_graph().draw_mermaid_png(
         draw_method=MermaidDrawMethod.API
 )
-with open("inicio_graph.png", "wb") as f:
+with open("diagrama_grafo_de_resposta.png", "wb") as f:
     f.write(png_bytes)
